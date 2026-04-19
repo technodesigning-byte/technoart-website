@@ -1,37 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TechnoArt System</title>
-  <style>
-    body {margin:0; font-family:Arial; background:#0f172a; color:white;}
-    header {padding:20px; text-align:center; background:#020617;}
-    h1 {color:#22c55e;}
-    .hero {padding:80px 20px; text-align:center;}
-    .btn {
-      background:#22c55e; padding:12px 20px;
-      color:black; text-decoration:none; border-radius:5px;
-    }
-    footer {text-align:center; padding:20px; background:#020617;}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechnoArt System | Engineering Excellence</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+body{background:#0a0f1c;color:#e5e7eb;}
+
+.container{width:90%;max-width:1200px;margin:auto;}
+
+header{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 0;
+}
+.logo{font-size:22px;font-weight:600;color:#22c55e;}
+
+nav a{color:#aaa;margin-left:25px;text-decoration:none;font-size:14px;}
+nav a:hover{color:#fff;}
+
+.hero{
+padding:100px 0;
+display:flex;align-items:center;justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.hero-text{max-width:600px;}
+.hero-text h1{font-size:48px;line-height:1.2;}
+.hero-text span{color:#22c55e;}
+
+.hero-text p{margin:20px 0;color:#9ca3af;}
+
+.btn{
+display:inline-block;
+padding:12px 24px;
+background:#22c55e;
+color:#000;
+border-radius:6px;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero-stats{
+margin-top:30px;
+display:flex;gap:30px;
+}
+
+.stat h3{color:#22c55e;}
+.stat p{font-size:12px;color:#aaa;}
+
+.section{padding:80px 0;}
+
+.section h2{text-align:center;margin-bottom:50px;font-size:32px;}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#111827;
+padding:30px;
+border-radius:12px;
+transition:0.3s;
+border:1px solid #1f2937;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:#22c55e;
+}
+
+.card h3{margin-bottom:10px;}
+
+.about{
+text-align:center;
+max-width:800px;
+margin:auto;
+color:#9ca3af;
+}
+
+.highlight{
+color:#22c55e;
+font-weight:600;
+}
+
+.cta{
+text-align:center;
+background:#020617;
+padding:60px 20px;
+border-radius:12px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+color:#6b7280;
+margin-top:40px;
+}
+</style>
 </head>
+
 <body>
 
+<div class="container">
+
 <header>
-  <h1>TechnoArt System</h1>
-  <p>Innovation in Electronics & PCB Design</p>
+<div class="logo">TechnoArt System</div>
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
 <section class="hero">
-  <h2>Design • Develop • Deliver</h2>
-  <p>Power Electronics | Automotive | Embedded Systems</p>
-  <a href="#" class="btn">Contact Us</a>
+<div class="hero-text">
+<h1>Delivering <span>Reliable Electronics</span> for Automotive & Industry</h1>
+<p>
+Specialized in PCB Design, Power Electronics, and Embedded Systems with
+<span class="highlight">23+ years of engineering leadership experience</span>.
+</p>
+
+<a href="#contact" class="btn">Start a Project</a>
+
+<div class="hero-stats">
+<div class="stat">
+<h3>23+</h3>
+<p>Years Experience</p>
+</div>
+<div class="stat">
+<h3>100+</h3>
+<p>Projects Delivered</p>
+</div>
+<div class="stat">
+<h3>Automotive</h3>
+<p>Domain Expertise</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="services">
+<h2>Core Services</h2>
+<div class="services">
+
+<div class="card">
+<h3>Advanced PCB Design</h3>
+<p>Multi-layer, high-speed, EMI/EMC compliant PCB design aligned with IPC standards.</p>
+</div>
+
+<div class="card">
+<h3>Automotive Electronics</h3>
+<p>Robust hardware design for automotive applications with reliability focus.</p>
+</div>
+
+<div class="card">
+<h3>Power Electronics</h3>
+<p>Inverter, SMPS, and efficient power system architecture design.</p>
+</div>
+
+<div class="card">
+<h3>End-to-End Product Development</h3>
+<p>Concept → Design → Prototype → Testing → Production support.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="about">
+<h2>About TechnoArt System</h2>
+<p class="about">
+TechnoArt System is built on deep engineering expertise in PCB design, power electronics,
+and automotive systems. With a strong focus on <span class="highlight">quality, reliability, and innovation</span>,
+we help businesses transform ideas into robust electronic products ready for real-world deployment.
+</p>
+</section>
+
+<section class="section" id="contact">
+<div class="cta">
+<h2>Let’s Build Something Powerful</h2>
+<p style="margin:15px 0;color:#9ca3af;">
+Have a project in mind? Let’s discuss and bring it to life.
+</p>
+
+<a href="mailto:info@technoartsystem.com" class="btn">Contact Now</a>
+</div>
 </section>
 
 <footer>
-  <p>© 2026 TechnoArt System</p>
+© 2026 TechnoArt System | Engineering Excellence
 </footer>
+
+</div>
 
 </body>
 </html>
